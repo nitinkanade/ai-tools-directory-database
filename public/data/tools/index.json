@@ -871,6 +871,46 @@
     "updatedAt": "2026-10-15"
   },
   {
+    "id": "health-vietnam",
+    "name": "Health Vietnam",
+    "slug": "health-vietnam",
+    "shortDescription": "Open 15-language health reference directory, 41 browser-private clinical calculators, 5 SKILL.md agent skills, and zero-auth Remote MCP.",
+    "categories": [
+      "research-knowledge",
+      "agents-workflows"
+    ],
+    "subcategories": [
+      "synthesizers",
+      "autonomous-apps"
+    ],
+    "tags": [
+      "agent",
+      "api",
+      "citations",
+      "datasets",
+      "evidence",
+      "privacy",
+      "research",
+      "science"
+    ],
+    "websiteUrl": "https://healthvietnam.com/en/ai-agent",
+    "pricing": {
+      "model": "free",
+      "details": "100% free with zero API key, signup, or usage paywall; directory and Agent Skills are licensed under CC BY 4.0.",
+      "lastVerifiedAt": "2026-12-15"
+    },
+    "platforms": [
+      "web",
+      "api"
+    ],
+    "isOpenSource": false,
+    "isFeatured": false,
+    "status": "published",
+    "lastVerifiedAt": "2026-12-15",
+    "createdAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
     "id": "hugging-face",
     "name": "Hugging Face",
     "slug": "hugging-face",

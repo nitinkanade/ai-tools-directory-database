@@ -1,0 +1,71 @@
+{
+  "id": "health-vietnam",
+  "name": "Health Vietnam",
+  "slug": "health-vietnam",
+  "shortDescription": "Open 15-language health reference directory, 41 browser-private clinical calculators, 5 SKILL.md agent skills, and zero-auth Remote MCP.",
+  "description": "Health Vietnam provides an evidence-based multilingual medical reference directory across 28 clinical specialties, 131 sub-specialties, and 961 A-Z topics (8 live web editions plus 7 reference gateways), alongside 41 free browser-private clinical calculators and screeners. For AI assistants and developers, it ships 5 installable SKILL.md agent skills, a zero-auth Streamable HTTP Remote MCP server (37 stateless calculators and 5 read-only clinical/knowledge tools), and an OpenAPI 3.1 endpoint. Informational and non-diagnostic.",
+  "categories": [
+    "research-knowledge",
+    "agents-workflows"
+  ],
+  "subcategories": [
+    "synthesizers",
+    "autonomous-apps"
+  ],
+  "tags": [
+    "agent",
+    "api",
+    "citations",
+    "datasets",
+    "evidence",
+    "privacy",
+    "research",
+    "science"
+  ],
+  "websiteUrl": "https://healthvietnam.com/en/ai-agent",
+  "pricing": {
+    "model": "free",
+    "details": "100% free with zero API key, signup, or usage paywall; directory and Agent Skills are licensed under CC BY 4.0.",
+    "lastVerifiedAt": "2026-12-15"
+  },
+  "platforms": [
+    "web",
+    "api"
+  ],
+  "isOpenSource": false,
+  "sourceCodeUrl": "https://github.com/healthvietnam/healthvietnam.com",
+  "isFeatured": false,
+  "status": "published",
+  "features": [
+    "5 installable Agent Skills (SKILL.md) for medical Q&A, lab interpretation, and nutrition planning",
+    "Zero-auth Streamable HTTP Remote MCP server with 5 read-only tools and 37 stateless calculators",
+    "41 free browser-private clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c)",
+    "15-language health reference directory (8 live site editions and 7 global gateway directories)"
+  ],
+  "useCases": [
+    "Grounding AI agent health and nutrition responses with canonical citations",
+    "Running browser-private clinical calculations and SI lab unit conversions (mmol/L to mg/dL)"
+  ],
+  "languageSupport": [
+    "English",
+    "Vietnamese",
+    "multilingual"
+  ],
+  "accountRequired": false,
+  "limitations": [
+    "Informational and educational reference only; non-diagnostic and not a substitute for clinical care.",
+    "GitHub repository uses CC BY 4.0 for reference guides and skills rather than an OSI-approved software license for the hosted web/MCP backend."
+  ],
+  "lastVerifiedAt": "2026-12-15",
+  "sourceReferences": [
+    "https://healthvietnam.com/en/ai-agent",
+    "https://healthvietnam.com/en/tools",
+    "https://github.com/healthvietnam/healthvietnam.com"
+  ],
+  "createdAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "seo": {
+    "title": "Health Vietnam — Open Medical Reference, Clinical Calculators & Remote MCP",
+    "description": "Explore Health Vietnam: 15-language evidence-based health directory, 41 browser-private clinical calculators, 5 Agent Skills, and zero-auth Remote MCP."
+  }
+}

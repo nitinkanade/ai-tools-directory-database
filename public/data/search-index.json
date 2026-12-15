@@ -719,6 +719,39 @@
     "isFeatured": true
   },
   {
+    "id": "health-vietnam",
+    "name": "Health Vietnam",
+    "slug": "health-vietnam",
+    "shortDescription": "Open 15-language health reference directory, 41 browser-private clinical calculators, 5 SKILL.md agent skills, and zero-auth Remote MCP.",
+    "categories": [
+      "research-knowledge",
+      "agents-workflows"
+    ],
+    "tags": [
+      "agent",
+      "api",
+      "citations",
+      "datasets",
+      "evidence",
+      "privacy",
+      "research",
+      "science"
+    ],
+    "features": [
+      "5 installable Agent Skills (SKILL.md) for medical Q&A, lab interpretation, and nutrition planning",
+      "Zero-auth Streamable HTTP Remote MCP server with 5 read-only tools and 37 stateless calculators",
+      "41 free browser-private clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c)",
+      "15-language health reference directory (8 live site editions and 7 global gateway directories)"
+    ],
+    "pricingModel": "free",
+    "platforms": [
+      "web",
+      "api"
+    ],
+    "isOpenSource": false,
+    "isFeatured": false
+  },
+  {
     "id": "hugging-face",
     "name": "Hugging Face",
     "slug": "hugging-face",
