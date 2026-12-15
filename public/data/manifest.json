@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0.0",
-  "datasetVersion": "2026.11.11-c38e179c",
-  "generatedAt": "2026-11-11T17:12:11.787062+00:00",
-  "totalTools": 48,
+  "datasetVersion": "2026.12.15-65b5da93",
+  "generatedAt": "2026-12-15T13:00:29.126537+00:00",
+  "totalTools": 49,
   "totalCategories": 20,
   "totalCollections": 6,
   "minAppVersion": "1.0.0",
@@ -19,8 +19,8 @@
     },
     "search-index.json": {
       "path": "/data/search-index.json",
-      "sha256": "9c6b66c027929dc4f02fc019d866c65ef6d918fb06f311a04b1eadb3b9f66b4b",
-      "bytes": 44059
+      "sha256": "23eb62f86a293b368f70493d101cbade9daddc067dfc4f290c22680cd007614c",
+      "bytes": 45140
     },
     "tags.json": {
       "path": "/data/tags.json",
@@ -137,6 +137,11 @@
       "sha256": "918a8cd3d951714f350f1166d7c495a270766ec58e8adc8d16b58683cfff0db6",
       "bytes": 2556
     },
+    "tools/health-vietnam.json": {
+      "path": "/data/tools/health-vietnam.json",
+      "sha256": "aec5fe89e88871fe95cf95e53cd70427e53a00cd72b057102d717dd85a264ac9",
+      "bytes": 3104
+    },
     "tools/hugging-face.json": {
       "path": "/data/tools/hugging-face.json",
       "sha256": "fc93bc3d3cc7c3b6b8d40211ff8d5a9a52159eabae8d2168089a953ad7a314e0",
@@ -144,8 +149,8 @@
     },
     "tools/index.json": {
       "path": "/data/tools/index.json",
-      "sha256": "84b94012831fe8b6ceb5041f580bd1cdbcbde4e786c9da3dd869139999c5f21b",
-      "bytes": 49952
+      "sha256": "fac2def90794954d0746c3854c7881dc7b5b31e205938e0e3b4660e958ea4316",
+      "bytes": 51026
     },
     "tools/intercom-fin.json": {
       "path": "/data/tools/intercom-fin.json",
@@ -274,8 +279,8 @@
     },
     "tools/by-category/agents-workflows.json": {
       "path": "/data/tools/by-category/agents-workflows.json",
-      "sha256": "1d5d28a7bba8860bfc38a4b289ccf6028f92a25af9ff2169675c3c3442f072b9",
-      "bytes": 275
+      "sha256": "001650daa18601263f43d6b11e9276257302e12261a73be313a922e8c016990a",
+      "bytes": 297
     },
     "tools/by-category/audio-music.json": {
       "path": "/data/tools/by-category/audio-music.json",
@@ -349,8 +354,8 @@
     },
     "tools/by-category/research-knowledge.json": {
       "path": "/data/tools/by-category/research-knowledge.json",
-      "sha256": "d182e3e03c2415bb0b51ef18a59377c73959c2bbacd633cf87f56a36e8e53bff",
-      "bytes": 137
+      "sha256": "1f60811b0f8bc2f82311390474310f89b105a4a6c32a4ef11880e8b9c722b94c",
+      "bytes": 159
     },
     "tools/by-category/seo-optimization.json": {
       "path": "/data/tools/by-category/seo-optimization.json",
