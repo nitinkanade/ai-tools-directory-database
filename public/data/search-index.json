@@ -909,6 +909,32 @@
     "isFeatured": true
   },
   {
+    "id": "lobbyclip",
+    "name": "LobbyClip",
+    "slug": "lobbyclip",
+    "shortDescription": "Turn two authorized photos into a short AI duo video with configurable duration, resolution and MP4 framing.",
+    "categories": [
+      "video-generation"
+    ],
+    "tags": [
+      "video-generation",
+      "creative",
+      "animation"
+    ],
+    "features": [
+      "Two-photo duo video generation",
+      "1–15-second duration",
+      "480p or 720p output",
+      "Portrait, square or landscape MP4 download"
+    ],
+    "pricingModel": "paid",
+    "platforms": [
+      "web"
+    ],
+    "isOpenSource": false,
+    "isFeatured": false
+  },
+  {
     "id": "lovable",
     "name": "Lovable",
     "slug": "lovable",
