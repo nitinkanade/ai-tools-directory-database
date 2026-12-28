@@ -1,8 +1,9 @@
 {
   "categoryId": "video-generation",
   "toolIds": [
+    "lobbyclip",
     "luma-dream-machine",
     "runway-gen-2"
   ],
-  "count": 2
+  "count": 3
 }

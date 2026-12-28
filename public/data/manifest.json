@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0.0",
-  "datasetVersion": "2026.11.11-c38e179c",
-  "generatedAt": "2026-11-11T17:12:11.787062+00:00",
-  "totalTools": 48,
+  "datasetVersion": "2026.12.28-3cbfadca",
+  "generatedAt": "2026-12-28T06:12:22.592907+00:00",
+  "totalTools": 49,
   "totalCategories": 20,
   "totalCollections": 6,
   "minAppVersion": "1.0.0",
@@ -19,8 +19,8 @@
     },
     "search-index.json": {
       "path": "/data/search-index.json",
-      "sha256": "9c6b66c027929dc4f02fc019d866c65ef6d918fb06f311a04b1eadb3b9f66b4b",
-      "bytes": 44059
+      "sha256": "55d02286d6a8473f7a6d29ec3eb151312e3718b58bd8857c1d1347e54df5ca25",
+      "bytes": 44706
     },
     "tags.json": {
       "path": "/data/tags.json",
@@ -144,8 +144,8 @@
     },
     "tools/index.json": {
       "path": "/data/tools/index.json",
-      "sha256": "84b94012831fe8b6ceb5041f580bd1cdbcbde4e786c9da3dd869139999c5f21b",
-      "bytes": 49952
+      "sha256": "6d70d3b5a56fe4f4e7bd62d2a72cbc6c34e3b70197080601bb252542d6060e4c",
+      "bytes": 50846
     },
     "tools/intercom-fin.json": {
       "path": "/data/tools/intercom-fin.json",
@@ -171,6 +171,11 @@
       "path": "/data/tools/langchain.json",
       "sha256": "1d08765eebdfc45c82ce216e6c39b6887a37f079f12f29a4238d98a1104e4c4b",
       "bytes": 2693
+    },
+    "tools/lobbyclip.json": {
+      "path": "/data/tools/lobbyclip.json",
+      "sha256": "8cd6e12fbe065fbc8f953a122347593a0e6e257ef049f8e55a4e95b6db5dbc3a",
+      "bytes": 2420
     },
     "tools/lovable.json": {
       "path": "/data/tools/lovable.json",
@@ -364,8 +369,8 @@
     },
     "tools/by-category/video-generation.json": {
       "path": "/data/tools/by-category/video-generation.json",
-      "sha256": "803591f89dac407b3fc6390452e1810428428fd84301dc7fb36960b282b89874",
-      "bytes": 117
+      "sha256": "35f1f61a16a6aed84d65552f1ec29557adff957474502077ecac0520a31f1213",
+      "bytes": 134
     },
     "tools/by-category/writing-content.json": {
       "path": "/data/tools/by-category/writing-content.json",

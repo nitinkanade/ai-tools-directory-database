@@ -1103,6 +1103,36 @@
     "updatedAt": "2026-10-15"
   },
   {
+    "id": "lobbyclip",
+    "name": "LobbyClip",
+    "slug": "lobbyclip",
+    "shortDescription": "Turn two authorized photos into a short AI duo video with configurable duration, resolution and MP4 framing.",
+    "categories": [
+      "video-generation"
+    ],
+    "subcategories": [],
+    "tags": [
+      "video-generation",
+      "creative",
+      "animation"
+    ],
+    "websiteUrl": "https://www.lobbyclip.com/",
+    "pricing": {
+      "model": "paid",
+      "details": "One-time video credits from $4.99; no subscription. Free static photo preview; limited one-use 3-second 480p Google trial, not a recurring free tier.",
+      "lastVerifiedAt": "2026-12-28"
+    },
+    "platforms": [
+      "web"
+    ],
+    "isOpenSource": false,
+    "isFeatured": false,
+    "status": "published",
+    "lastVerifiedAt": "2026-12-28",
+    "createdAt": "2026-12-28",
+    "updatedAt": "2026-12-28"
+  },
+  {
     "id": "lovable",
     "name": "Lovable",
     "slug": "lovable",

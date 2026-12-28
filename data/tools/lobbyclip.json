@@ -1,0 +1,62 @@
+{
+  "id": "lobbyclip",
+  "name": "LobbyClip",
+  "slug": "lobbyclip",
+  "shortDescription": "Turn two authorized photos into a short AI duo video with configurable duration, resolution and MP4 framing.",
+  "description": "LobbyClip is a browser-based image-to-video tool for personal creators. Upload two authorized photos, choose a duo interaction effect, and select 1–15 seconds, 480p or 720p, and portrait, square or landscape MP4 output. Static photo-layout preview is free. Video generation uses one-time credits from $4.99 without a subscription. Eligible Google users can request one lifetime 3-second 480p trial during 16:00–10:00 next day Beijing time, subject to service availability and capacity.",
+  "categories": [
+    "video-generation"
+  ],
+  "tags": [
+    "video-generation",
+    "creative",
+    "animation"
+  ],
+  "websiteUrl": "https://www.lobbyclip.com/",
+  "pricing": {
+    "model": "paid",
+    "details": "One-time video credits from $4.99; no subscription. Free static photo preview; limited one-use 3-second 480p Google trial, not a recurring free tier.",
+    "lastVerifiedAt": "2026-12-28"
+  },
+  "platforms": [
+    "web"
+  ],
+  "isOpenSource": false,
+  "sourceCodeUrl": null,
+  "isFeatured": false,
+  "status": "published",
+  "features": [
+    "Two-photo duo video generation",
+    "1–15-second duration",
+    "480p or 720p output",
+    "Portrait, square or landscape MP4 download"
+  ],
+  "useCases": [
+    "Create a short duo interaction clip from two authorized portraits"
+  ],
+  "languageSupport": [
+    "English",
+    "Chinese",
+    "Spanish",
+    "Portuguese",
+    "French"
+  ],
+  "accountRequired": false,
+  "limitations": [
+    "Trial requires Google sign-in and is limited to one lifetime 3-second 480p video during the stated time window, subject to capacity.",
+    "Additional video generation is paid. Guest payment and generation depend on purchase availability.",
+    "Closed source; no public API."
+  ],
+  "lastVerifiedAt": "2026-12-28",
+  "sourceReferences": [
+    "https://www.lobbyclip.com/",
+    "https://www.lobbyclip.com/pricing",
+    "https://www.lobbyclip.com/guides/how-to-make-hotel-lobby-ai-video"
+  ],
+  "createdAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "seo": {
+    "title": "LobbyClip — Two-Photo AI Duo Video Tool",
+    "description": "Create a short duo video from two authorized photos, with configurable duration, resolution and MP4 framing."
+  }
+}
